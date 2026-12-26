@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Website portofolio pribadi Raditya Septi Pratama."
+    />
+    <meta name="author" content="Raditya Septi Pratama" />
+
+    <title>RADITYA SEPTI PRATAMA | Personal Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Icon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor"></div>
+    <div class="cursor-glow"></div>
+
+    <!-- NAVBAR -->
+    <header class="header">
+      <nav class="navbar container">
+        <a href="#home" class="logo"> RADITYA<span>.</span> </a>
+
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="nav-button"
+          >Let's Talk <i class="fas fa-arrow-up-right-from-square"></i
+        ></a>
+
+        <button class="menu-toggle" aria-label="Buka menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <!-- HOME SECTION -->
+      <section id="home" class="hero section">
+        <div class="hero-background"></div>
+
+        <div class="container hero-content">
+          <div class="hero-text">
+            <p class="hero-greeting">
+              <span class="status-dot"></span>
+              HELLO, WELCOME TO MY PORTFOLIO
+            </p>
+
+            <h1>
+              I'm <span class="gradient-text" id="hero-name">Raditya</span
+              ><br />
+              <span id="hero-lastname">Septi Pratama.</span>
+            </h1>
+
+            <h2 class="hero-subtitle" id="hero-profession">
+              Creative Thinker & Future Professional
+            </h2>
+
+            <p class="hero-description" id="hero-description">
+              Saat ini saya merupakan mahasiswa aktif di Universitas Islam
+              Negeri Sumatera Utara, Fakultas Sains dan Teknologi, Program Studi
+              Ilmu Komputer. Saat ini juga saya sedang memperdalam satu bidang
+              yaitu "Web Developer", dan saya mampu berkerja secara individu
+              maupun secara tim. Serta saya mampu berkomunikasi dengan baik.
+            </p>
+
+            <div class="hero-buttons">
+              <a href="#projects" class="button button-primary">
+                Explore My Work <i class="fas fa-arrow-right"></i>
+              </a>
+
+              <a href="#about" class="button button-outline"> About Me </a>
+            </div>
+
+            <div class="social-links">
+              <a href="#" aria-label="Instagram"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" aria-label="LinkedIn"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+              <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+          </div>
+
+          <div class="hero-image">
+            <div class="image-glow"></div>
+
+            <!-- Ganti URL ini dengan foto pribadi -->
+            <img
+              src="assets/profile.png"
+              alt="Foto profil Raditya Septi Pratama"
+              class="profile-image"
+              id="profile-photo"
+            />
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator">
+          SCROLL TO EXPLORE
+          <i class="fas fa-arrow-down"></i>
+        </a>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="about section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-label">GET TO KNOW ME</span>
+            <h2>About <span class="gradient-text">Me</span></h2>
+            <p>Discover my journey, passion, and personality.</p>
+          </div>
+
+          <div class="about-content">
+            <div class="about-card">
+              <div class="about-icon">
+                <i class="fas fa-user-astronaut"></i>
+              </div>
+
+              <h3>Who Am I?</h3>
+
+              <p id="about-bio">
+                Saya Raditya Septi Pratama merupakan individu yang memiliki
+                motivasi tinggi untuk mengembangkan kemampuan di bidang Web
+                Developer.
+              </p>
+
+              <p>
+                Saya percaya bahwa proses belajar, konsistensi, dan kreativitas
+                merupakan kunci untuk mencapai perkembangan diri.
+              </p>
+            </div>
+
+            <div class="about-details">
+              <div class="detail-item">
+                <span>Full Name</span>
+                <h4 id="about-name">Raditya Septi Pratama</h4>
+              </div>
+
+              <div class="detail-item">
+                <span>Profession</span>
+                <h4 id="about-profession">Student / Creative Enthusiast</h4>
+              </div>
+
+              <div class="detail-item">
+                <span>Location</span>
+                <h4 id="about-location">Medan, Sumatera Utara, Indonesia</h4>
+              </div>
+
+              <div class="detail-item">
+                <span>Interest</span>
+                <h4>Technology & Creativity</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="skills section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-label">MY EXPERTISE</span>
+            <h2>My <span class="gradient-text">Skills</span></h2>
+            <p>Some abilities that I continue to develop.</p>
+          </div>
+
+          <div class="skills-grid" id="skills-list">
+            <div class="skill-card">
+              <i class="fas fa-comments"></i>
+              <h3>Public Speaking</h3>
+              <p>Communication and presentation.</p>
+            </div>
+
+            <div class="skill-card">
+              <i class="fab fa-html5"></i>
+              <h3>HTML</h3>
+              <p>Web structure and development.</p>
+            </div>
+
+            <div class="skill-card">
+              <i class="fab fa-css3-alt"></i>
+              <h3>CSS</h3>
+              <p>Modern styling and design.</p>
+            </div>
+
+            <div class="skill-card">
+              <i class="fab fa-js"></i>
+              <h3>JavaScript</h3>
+              <p>Interactive web development.</p>
+            </div>
+
+            <div class="skill-card">
+              <i class="fas fa-code"></i>
+              <h3>C++</h3>
+              <p>Programming fundamentals.</p>
+            </div>
+
+            <div class="skill-card">
+              <i class="fas fa-file-word"></i>
+              <h3>Microsoft Word</h3>
+              <p>Document creation and editing.</p>
+            </div>
+
+            <div class="skill-card">
+              <i class="fas fa-palette"></i>
+              <h3>Canva</h3>
+              <p>Graphic design and creativity.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION SECTION -->
+      <section id="education" class="education section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-label">MY BACKGROUND</span>
+            <h2>My <span class="gradient-text">Education</span></h2>
+            <p>My educational journey and learning experience.</p>
+          </div>
+
+          <div class="timeline" id="education-list">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+
+              <div class="timeline-card">
+                <span class="timeline-date">Education History</span>
+                <h3>My Educational Journey</h3>
+                <p>
+                  Saya merupakan Alumni MAS Pondok Pesantren Tahfizh Darul
+                  Qur'an dan saat ini saya tengah menempuh pendidikan S1 di
+                  Universitas Islam Negeri Sumatera Utara.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS SECTION -->
+      <section id="projects" class="projects section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-label">MY RECENT WORK</span>
+            <h2>Featured <span class="gradient-text">Projects</span></h2>
+            <p>A collection of my creative works and projects.</p>
+          </div>
+
+          <div class="projects-grid" id="projects-list">
+            <div class="project-card">
+              <div class="project-image">
+                <i class="fas fa-laptop-code"></i>
+              </div>
+
+              <div class="project-info">
+                <span class="project-category">Portfolio</span>
+                <h3>Personal Portfolio Website</h3>
+                <p>
+                  A personal website showcasing my profile, skills, and
+                  projects.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE SECTION -->
+      <section id="experience" class="experience section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-label">MY JOURNEY</span>
+            <h2>My <span class="gradient-text">Experience</span></h2>
+            <p>Activities, achievements, and experiences.</p>
+          </div>
+
+          <div class="experience-list" id="experience-list">
+            <div class="experience-card">
+              <i class="fas fa-briefcase"></i>
+              <div>
+                <h3>My Experience</h3>
+                <p>
+                  Pengalaman saya beberapa tahun terakhir ini adalah mengikuti
+                  Workshop Web Development yang diadakan oleh pihak Laboratorium
+                  Ilmu Komputer Fakultas Sains dan Teknologi Universitas Islam
+                  Negeri Sumatera Utara.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="contact section">
+        <div class="container">
+          <div class="section-heading">
+            <span class="section-label">GET IN TOUCH</span>
+            <h2>Let's <span class="gradient-text">Connect</span></h2>
+            <p>Have a project or opportunity? Feel free to contact me.</p>
+          </div>
+
+          <div class="contact-content">
+            <div class="contact-info">
+              <h3>Let's work together!</h3>
+
+              <p>
+                Saya terbuka untuk berdiskusi, berkolaborasi, dan membuka
+                wawasan baru.
+              </p>
+
+              <div class="contact-detail">
+                <i class="fas fa-envelope"></i>
+                <span>Email</span>
+              </div>
+
+              <div class="contact-detail">
+                <i class="fas fa-location-dot"></i>
+                <span>Indonesia</span>
+              </div>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Enter subject"
+                  required
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Your Message</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="Write your message..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="button button-primary">
+                Send Message <i class="fas fa-paper-plane"></i>
+              </button>
+
+              <p id="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <a href="#home" class="logo"> RADITYA<span>.</span> </a>
+
+        <p>© 2026 Raditya Septi Pratama. All Rights Reserved.</p>
+
+        <a href="#home" class="back-to-top">
+          Back to Top <i class="fas fa-arrow-up"></i>
+        </a>
+      </div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+  </body>
+</html>
